@@ -1,8 +1,10 @@
 # HAPR Wiki
 
-**HAPR** (HAProxy Audit & Reporting Tool) is a Python CLI that audits HAProxy configurations against a security baseline across 13 categories. It parses configs, scores them, optionally performs live TLS scanning and CVE lookups, generates topology graphs, and produces self-contained HTML reports.
+**HAPR** (HAProxy Audit & Reporting Tool) is a Python CLI that audits HAProxy configurations against a 103-check security baseline across 13 categories. It parses configs, scores them, optionally performs live TLS scanning and CVE lookups, generates topology graphs, and produces self-contained HTML reports.
 
-## Research Documents
+## Documentation
 
-- [Advanced Security Features Research](Advanced-Security-Features-Research) — In-depth research on HAProxy advanced security features including SPOE/SPOA, Lua scripting, mTLS, JWT validation, HTTP/2 hardening, and more, organized by assessment tier.
-- [Gap Assessment Report](Gap-Assessment-Report) — Comprehensive gap assessment of the HAPR security baseline against HAProxy official documentation, DISA STIG, NIST, OWASP, PCI DSS, and other industry frameworks. Includes tiered level definitions, reclassification recommendations, and an implementation roadmap.
+- **[HAPR User Guide](HAPR-User-Guide)** — Installation, CLI commands, running standalone and network assessments with examples.
+- **[Understanding the Report](Understanding-the-Report)** — Walkthrough of the HTML report: executive summary, category scores, findings, topology graph, and scan results.
+- **[HAPR Framework](HAPR-Framework)** — Scoring model, security baseline, tier definitions, compliance mappings, and how to customize or extend checks.
+- **[HAProxy Security Guide](HAProxy-Security-Guide)** — Overview of HAProxy security features with curated reference links for deeper learning.
